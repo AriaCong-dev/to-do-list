@@ -1,0 +1,17 @@
+# Build outputs
+TodoList.app/
+todo-list
+backend/dist/
+
+# Frontend build
+frontend/.next/
+frontend/out/
+frontend/node_modules/
+frontend/package-lock.json
+frontend/next-env.d.ts
+
+# OS
+.DS_Store
+
+# Data (local only — do not commit personal tasks)
+# ~/Library/Application Support/TodoList/data.json  ← not in repo anyway
